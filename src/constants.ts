@@ -240,7 +240,7 @@ export const traineeOptions: Option<number>[] = [
 	{ name: 'Sweep Tosho (Platanus Witch)', value: 104401, status: 'released' },
 	{ name: 'Sweep Tosho (Realize・Rune)', value: 104402, status: 'upcoming' },
 	{ name: 'Symboli Kris S (Jetblack Automaton)', value: 108302, status: 'upcoming' },
-	{ name: 'Symboli Kris S (Onyx Soldier)', value: 108301, status: 'upcoming' },
+	{ name: 'Symboli Kris S (Onyx Soldier)', value: 108301, status: 'released' },
 	{ name: 'Symboli Rudolf (Adamant Sovereign)', value: 101703, status: 'upcoming' },
 	{ name: 'Symboli Rudolf (Archer by Moonlight)', value: 101702, status: 'released' },
 	{ name: "Symboli Rudolf (Emperor's Path)", value: 101701, status: 'released' },
